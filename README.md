@@ -1,0 +1,1 @@
+Fragrance intelligence is a natural-language fragrance search and recommendation tool. Users describe what they want ("Smells like rainy forest, but sweeter, for winter evenings) and get ranked fragrances with an explanation for each pick.
